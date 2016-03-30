@@ -1,6 +1,6 @@
 Welcome to the Pixy Camera for Robotics wiki made by ROBODOX!
 
-![robo599](Libraries\Documents\laptop wallpaper.png)
+![robo599](https://raw.githubusercontent.com/khungryapple/Arduino_Code/master/laptop%20wallpaper.png)
 
 The wiki contains breakdown of the pixy code in three languages that are widely used in FIRST robotics
 
